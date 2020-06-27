@@ -1,21 +1,28 @@
 ## Features
 
-* Sockel für ...
-* Unterstützt [**MicroPython**](https://micropython.org/)
+* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [**MicroPython**](https://micropython.org/)
+* 8-channel servo current sensing
+* Socket for serial HC05 BlueTooth Module
+* Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
+* Connectors for servo battery voltage, buzzer, 1-cell LiPo battery, and potentiometer (e.g. mode selection)
+* Supports [**MicroPython**](https://micropython.org/)
 
 ## Board 
 
-### Aktuelle Platine
+### Current PCB
 
 ![](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png) 
 
-### Versionen
+### Versions
 
-* 0.3 - Prototyp.  
+* 0.3 - Prototype  
 
-### Anschlüsse und Jumper
+### Connectors, sockets und jumpers
 
 Anschluss | Beschreibung | MicroPython
 --- | --- | ---
-**J2** | Wählt aus, ob GPIO32/A7 (ESP32) am I2C-Anschluss oder am DIO-Anschluss (als Kanal #3) zur Verfügung steht |
-**J3** | Sockel für ein [5V Step-Up-Spannungsregler](https://www.pololu.com/product/2562)-Modul, mit dem alle 5V-Funktionen des Boards versorgt werden. |
+**bat** | Connector to measure servo battery voltage | pin 33 (ADC1/5)
+**SC** | Servo controller via serial port |
+**buzz** | Connector for passive piezzo buzzer |
+**pot** | Connector for potentiometer | pin 32 (ADC1/4)
+**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module that support all 5V devices of the board |
