@@ -22,7 +22,7 @@
 Anschluss | Beschreibung | MicroPython
 --- | --- | ---
 **bat** | Connector to measure servo battery voltage | pin 33 (ADC1/5)
-**SC** | Servo controller via serial port (UART 2) | pins 22,21 (RX,TX)
+**SC** | Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354) via serial port (UART 2) | pins 22,21 (RX,TX)
 **buzz** | Connector for passive piezzo buzzer |
 **pot** | Connector for potentiometer | pin 32 (ADC1/4)
 **J1** | Jumper; if set TinyPICO uses 5V supply from **Cli** connector. In this case, **J2** must be empty (no voltage regulator) |
