@@ -2,7 +2,7 @@
 
 * Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [**MicroPython**](https://micropython.org/)
 * 8-channel servo current sensing
-* Socket for serial HC05 BlueTooth Module
+* Socket for serial [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1)
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
 * Connectors for servo battery voltage, buzzer, 1-cell LiPo battery, and potentiometer (e.g. mode selection)
 * Supports [**MicroPython**](https://micropython.org/)
@@ -22,8 +22,10 @@
 Anschluss | Beschreibung | MicroPython
 --- | --- | ---
 **bat** | Connector to measure servo battery voltage | pin 33 (ADC1/5)
-**SC** | Servo controller via serial port |
+**SC** | Servo controller via serial port (UART 2) | pins 22,21 (RX,TX)
 **buzz** | Connector for passive piezzo buzzer |
 **pot** | Connector for potentiometer | pin 32 (ADC1/4)
 **J1** | Jumper; if set TinyPICO uses 5V supply from **Cli** connector. In this case, **J2** must be empty (no voltage regulator) |
-**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board |
+**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
+**Cli** | Connector to robotling client board to receive commands via serial connection (UART 1); alternative to **BT** | pins 4,14 (RX,TX)
+**BT** | Socket for [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1) to receive commands via serial connection (UART 1); ; alternative to **Cli** | pins 4,14 (RX,TX)
