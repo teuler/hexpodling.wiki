@@ -7,7 +7,7 @@
 
 ### Aktuelle Platine
 
-![](https://github.com/teuler/hexbotline/blob/master/pictures/hexpod_v0_3.png) 
+![](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png) 
 
 ### Versionen
 
