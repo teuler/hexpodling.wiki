@@ -19,7 +19,7 @@
 
 ### Connectors, sockets und jumpers
 
-Anschluss | Beschreibung | MicroPython
+Connector | Description | MicroPython
 --- | --- | ---
 **bat** | Connector to measure servo battery voltage | pin 33 (ADC1/5)
 **SC** | Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354) via serial port (UART 2) | pins 22,21 (RX,TX)
