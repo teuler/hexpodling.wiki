@@ -25,4 +25,5 @@ Anschluss | Beschreibung | MicroPython
 **SC** | Servo controller via serial port |
 **buzz** | Connector for passive piezzo buzzer |
 **pot** | Connector for potentiometer | pin 32 (ADC1/4)
-**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module that support all 5V devices of the board |
+**J1** | Jumper; if set TinyPICO uses 5V supply from **Cli** connector. In this case, **J2** must be empty (no voltage regulator) |
+**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board |
