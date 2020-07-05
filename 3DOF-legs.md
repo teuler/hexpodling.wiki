@@ -4,7 +4,7 @@ The coxa servos are those from the original Vorpal; these are Tower Pro [MG90S m
 `hinge_v1.stl`, `hinge_v1_alternative.stl`   
 
 ### Femur (upper leg) 
-For the upper leg, the original servos sort of work but they have clearly a problem carrying the weight of the body. An alternative is to replace them with Savöx [SH-0255MG mini servos](https://www.savox-shop.com/de/savoex-sh-0255mg-servo.html)). They are more expensive but provide ~30% more torque (31 Ncm instead of 21 Ncm at 4.8 V).
+For the upper leg, the original servos sort of work but they have clearly a problem carrying the weight of the body. They can be replaced, for instance, with Savöx [SH-0255MG mini servos](https://www.savox-shop.com/de/savoex-sh-0255mg-servo.html)). These are more expensive but provide ~30% more torque (31 Ncm instead of 21 Ncm at 4.8 V).
 
 `femur_v1.stl`  
 
