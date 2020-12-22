@@ -35,6 +35,13 @@ Connector | Description | MicroPython
 
 * Socket for [FeatherS2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
 * ...
+* 2x I²C connectors ([Stemma QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt) format)
+* 2x serial ports, one to connect to the "walk engine" board (`Cli`), and one extra (`COM2`) accessible via a [Stemma QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt) connector or as pins
+* 8-channel analog-in (`Ain`), 5V-tolerant
+* 4x digital I/O with 5V supply (**warning: I/O pins are not 5V-tolerant**)
+* Power via 1-cell LiPo battery or from 5V step-up voltage regulator (selectable)
+* Onboard LED
+
 
 ### Current PCB
 
