@@ -6,6 +6,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 ### Body
 * [`base_v5.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:
+
   * Improved holders for the hip servos inside the body (orange)
   * Axes to hold ball-bearings for hip servos (green)
   * Shafts (gray) for a 3rd set of servo cables, because in the 3DOF version three servos per leg are needed 
