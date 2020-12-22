@@ -16,7 +16,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="380"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
 ### Legs
-* [`hinge_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1.stl), [`hinge_v1_alternative.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1_alternative.stl)
+* [`hinge_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1.stl), [`hinge_v1_alternative.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1_alternative.stl)  
   Leg (coxa). One coxa requires two hinges.
   * Space for ball-bearing
   * Hole to fix two hinges with an M3 screw.
