@@ -6,24 +6,31 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 ### Body
 * [`base_v5.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:  
+
   * Improved holders for the hip servos inside the body (orange)
   * Axes to hold ball-bearings for hip servos (green)
   * Shafts (gray) for a 3rd set of servo cables, because in the 3DOF version three servos per leg are needed 
+
 * [`lid_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/lid_v1.stl)    
   "lid" for body with space for battery and mounts for electronics caddy (new)
+
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronic_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="380"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
+
 ### Legs
+
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
+
 * [`hinge_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1.stl), [`hinge_v1_alternative.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1_alternative.stl)  
   Leg (coxa). One coxa requires two hinges:
   * Space for ball-bearing
   * Hole to fix two hinges with an M3 screw.
   * Alternative with a smaller hole to fix horn of mini servos with M2.0 screws 
     (e.g. [SH-0255MG](https://www.savox-shop.com/de/savoex-sh-0255mg-servo.html))
-The coxa servos are those from the original Vorpal; these are Tower Pro [MG90S mini servos](https://www.towerpro.com.tw/product/mg90s-3/). As these servos displayed "hunting" behaviour, rubber o-rings were added as described [here](https://vorpalrobotics.com/wiki/index.php/Tower_Pro_MG90S_Vs._Clones#Servo_.22Hunting.22).
+
+  The coxa servos are those from the original Vorpal; these are Tower Pro [MG90S mini servos](https://www.towerpro.com.tw/product/mg90s-3/). As these servos displayed "hunting" behaviour, rubber o-rings were added as described [here](https://vorpalrobotics.com/wiki/index.php/Tower_Pro_MG90S_Vs._Clones#Servo_.22Hunting.22).
 
 
 * [`femur_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/femur_v1.stl)
