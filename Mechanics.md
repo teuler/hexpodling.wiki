@@ -23,8 +23,7 @@ All leg parts were modified compared to the original Vorpal - mainly to allow fo
   * Hole to fix two hinges with an M3 screw.
   * Alternative with a smaller hole to fix horn of mini servos with M2.0 screws 
     (e.g. [SH-0255MG](https://www.savox-shop.com/de/savoex-sh-0255mg-servo.html))
-
-  The coxa servos are those from the original Vorpal; these are Tower Pro [MG90S mini servos](https://www.towerpro.com.tw/product/mg90s-3/). As these servos displayed "hunting" behaviour, rubber o-rings were added as described [here](https://vorpalrobotics.com/wiki/index.php/Tower_Pro_MG90S_Vs._Clones#Servo_.22Hunting.22).
+The coxa servos are those from the original Vorpal; these are Tower Pro [MG90S mini servos](https://www.towerpro.com.tw/product/mg90s-3/). As these servos displayed "hunting" behaviour, rubber o-rings were added as described [here](https://vorpalrobotics.com/wiki/index.php/Tower_Pro_MG90S_Vs._Clones#Servo_.22Hunting.22).
 
 
 * [`femur_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/femur_v1.stl)
