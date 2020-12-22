@@ -27,7 +27,7 @@ Connector | Description | MicroPython
 **J1** | Jumper; if set TinyPICO uses 5V supply from **Cli** connector. In this case, **J2** must be empty (no voltage regulator) |
 **J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
 **Cli** | Connector to robotling client board to receive commands via serial connection (UART 1); alternative to **BT** | pins 4,14 (RX,TX)
-**BT** | Socket for [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1) to receive commands via serial connection (UART 1); ; alternative to **Cli** | pins 4,14 (RX,TX)
+**BT** | Socket for [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1) to receive commands via serial connection (UART 1); alternative to **Cli** | pins 4,14 (RX,TX)
 
 ## Board for "behaviour engine"
 
