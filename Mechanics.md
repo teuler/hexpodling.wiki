@@ -13,11 +13,11 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
-[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
-
 ## Legs
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
+
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
 
 ### Coxa (hip)
 
