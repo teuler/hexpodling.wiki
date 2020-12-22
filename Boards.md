@@ -57,8 +57,8 @@ Connector | Description | CircuitPython
 **J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
 **J3** | 3.3V power from the Feather's standard 3V3 pin or from the FeatherS2's extra 3V3 pin. |
 **J4** | If jumper set, then Feather is supplied with 5V from regulator via the `VUSB` pin (**FeatherS2 only**). In this case, no battery must be connected to `LiPo` |
-**DIO** | 4x digital I/O (**not 5V-tolerant**), each with ground and 5V pins | pins IO17,IO17,IO7,(IO6)
-**Ain** | 8x analog-in (5V-tolerant), each with ground and 5V pins | pins SCK,MOSI,MISO,IO3
+**DIO** | 4x digital I/O (**not 5V-tolerant**), each with ground and 5V pins | pins IO17,IO17, IO7,(IO6)
+**Ain** | 8x analog-in (5V-tolerant), each with ground and 5V pins | pins SCK,MOSI, MISO,IO3
 **Cli** | Serial connection to host board | pins TX,RX
 **COM2** | Additional serial port (e.g. for [TeraRanger Evo Mini 1](https://www.terabee.com/shop/lidar-tof-range-finders/teraranger-evo-mini/)) | pins IO33,IO5 (TX2,RX2)
 **I2C1,2** | I2C ports, each with 3.3V and ground | pins SCL,SDA 
