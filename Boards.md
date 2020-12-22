@@ -34,14 +34,12 @@ Connector | Description | MicroPython
 ### Features
 
 * Socket for [FeatherS2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
-* ...
 * 2x I²C connectors ([Stemma QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt) format)
 * 2x serial ports, one to connect to the "walk engine" board (`Cli`), and one extra (`COM2`) accessible via a [Stemma QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt) connector or as pins
-* 8-channel analog-in (`Ain`), 5V-tolerant
-* 4x digital I/O with 5V supply (**warning: I/O pins are not 5V-tolerant**)
+* 8-channel analog-in (`Ain`), 5V-tolerant, with 5V power supply
+* 4x digital I/O (`DIO`) with 5V power supply (**warning: I/O pins are not 5V-tolerant**)
 * Power via 1-cell LiPo battery or from 5V step-up voltage regulator (selectable)
-* Onboard LED
-
+* 1x connector for NeoPixel, onboard LED
 
 ### Current PCB
 
@@ -51,3 +49,17 @@ Connector | Description | MicroPython
 
 * 0.3 - Prototype  
 * 0.4 - Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. Also added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
+
+### Connectors, sockets und jumpers
+
+Connector | Description | CircuitPython
+--- | --- | ---
+**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
+**J3** | 3.3V power from the Feather's standard 3V3 pin or from the FeatherS2's extra 3V3 pin. |
+**J4** | If jumper set, then Feather is supplied with 5V from regulator via the `VUSB` pin (**FeatherS2 only**) |
+**DIO** | 4x digital I/O (**not 5V-tolerant**), each with ground and 5V pins |
+**Ain** | 8x analog-in (5V-tolerant), each with ground and 5V pins |
+**Cli** | Serial connection to host board |
+**COM2** | Additional serial port (e.g. for [TeraRanger Evo Mini 1](https://www.terabee.com/shop/lidar-tof-range-finders/teraranger-evo-mini/) | IO33, IO05 (TX2, RX2)
+**I2C1,2** | I2C ports, each with 3.3V and ground | pins SCL, SDA 
+**NP** | NeoPixel | pin A10
