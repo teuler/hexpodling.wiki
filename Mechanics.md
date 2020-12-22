@@ -2,7 +2,9 @@
 
 The following image shows the body of the robot, highlighting the additions compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php/Vorpal_The_Hexapod_Assembly_Instructions#3D_Printing_the_Plastic_Parts) part. First, additional shafts (grey) were added for the cables of the third set of servos. Next, to fix the servos better to the base plate of the robot, stops (orange) were added. Finally, to allow to use real ball-bearings, axes (green) were added.
 
-![](https://github.com/teuler/hexbotling/blob/master/pictures/base_new_parts_highlighted.png) 
+<p align="center">
+  <img width="720" src="https://github.com/teuler/hexbotling/blob/master/pictures/base_new_parts_highlighted.png"></img>
+</p>
 
 ## Legs
 
