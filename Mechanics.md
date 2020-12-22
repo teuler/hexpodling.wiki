@@ -18,7 +18,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 ### Legs
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 * [`hinge_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1.stl), [`hinge_v1_alternative.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/hinge_v1_alternative.stl)  
-  Leg (coxa). One coxa requires two hinges.
+  Leg (coxa). One coxa requires two hinges:
   * Space for ball-bearing
   * Hole to fix two hinges with an M3 screw.
   * Alternative with a smaller hole to fix horn of mini servos with M2.0 screws 
