@@ -43,4 +43,4 @@ Connector | Description | MicroPython
 ### Versions
 
 * 0.3 - Prototype  
-* 0.4 - Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. Also, added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
+* 0.4 - Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. Also added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
