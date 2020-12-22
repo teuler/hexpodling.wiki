@@ -1,4 +1,4 @@
-Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) parts, a few modifications were made. These modifications are described in the following. For .STL files of these parts, see [here](https://github.com/teuler/hexbotling/tree/master/printed_parts).
+Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) parts, a few modifications were made. These modifications are described in the following. For `.STL` files of these parts, see [here](https://github.com/teuler/hexbotling/tree/master/printed_parts).
 
 ## Body
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="420"/>](https://github.com/teuler/hexbotling/blob/master/pictures/base.png)
