@@ -1,12 +1,12 @@
-## Features
+## Board for "walk engine"
+
+### Features
 
 * Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/)
 * 8-channel servo current sensing (for estimating the servo load)
 * Socket for serial [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1)
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
 * Connectors for servo battery voltage, buzzer, 1-cell LiPo battery, and potentiometer (e.g. mode selection)
-
-## Board 
 
 ### Current PCB
 
@@ -28,3 +28,18 @@ Connector | Description | MicroPython
 **J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
 **Cli** | Connector to robotling client board to receive commands via serial connection (UART 1); alternative to **BT** | pins 4,14 (RX,TX)
 **BT** | Socket for [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1) to receive commands via serial connection (UART 1); ; alternative to **Cli** | pins 4,14 (RX,TX)
+
+## Board for "behaviour engine"
+
+### Features
+
+* Socket for [Feathers2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
+* ...
+
+### Current PCB
+
+![](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png) 
+
+### Versions
+
+* 0.3 - Prototype  
