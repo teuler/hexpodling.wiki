@@ -14,7 +14,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`lid_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/lid_v1.stl)    
   "lid" for body with space for battery and mounts for electronics caddy (new)
 
-* [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronic_caddy_v2.stl)  
+* [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="380"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
