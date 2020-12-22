@@ -26,7 +26,7 @@ For the upper leg, the original servos sort of worked but they have clearly a pr
 
 `femur_v1.stl`  
 
-## Tibia (lower leg including foot)
+### Tibia (lower leg including foot)
 Finally, the tibia servors are [MG90S mini servos](https://www.towerpro.com.tw/product/mg90s-3/) as those used for the coxa.
 
 `tibea_v1.stl`, `tibea_v1_alternative.stl`  
