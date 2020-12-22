@@ -33,13 +33,14 @@ Connector | Description | MicroPython
 
 ### Features
 
-* Socket for [Feathers2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
+* Socket for [FeatherS2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
 * ...
 
 ### Current PCB
 
-![](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png) 
+![](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png) 
 
 ### Versions
 
 * 0.3 - Prototype  
+* 0.4 - Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. Also, added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
