@@ -1,6 +1,6 @@
 ## Features
 
-* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [**MicroPython**](https://micropython.org/)
+* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/)
 * 8-channel servo current sensing (for estimating the servo load)
 * Socket for serial [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1)
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
