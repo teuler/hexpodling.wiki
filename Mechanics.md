@@ -1,19 +1,15 @@
 Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) parts, a few modifications were made. These modifications are described in the following. For .STL files of these parts, see [here](https://github.com/teuler/hexbotling/tree/master/printed_parts).
 
-## Body
-
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="380"/>](https://github.com/teuler/hexbotling/blob/master/pictures/base.png)
-### Body
+## Body
 * [`base_v5.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:  
-
   * Improved holders for the hip servos inside the body (orange)
   * Axes to hold ball-bearings for hip servos (green)
   * Shafts (gray) for a 3rd set of servo cables, because in the 3DOF version three servos per leg are needed 
-
+* [`base_v5.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/base_v5.stl)  
 * [`lid_v1.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/lid_v1.stl)    
   "lid" for body with space for battery and mounts for electronics caddy (new)
-
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
