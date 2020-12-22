@@ -1,7 +1,7 @@
 Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) parts, a few modifications were made. These modifications are described in the following. For .STL files of these parts, see [here](https://github.com/teuler/hexbotling/tree/master/printed_parts).
 
 ## Body
-[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="280"/>](https://github.com/teuler/hexbotling/blob/master/pictures/base.png)
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexbotling/blob/master/pictures/base.png)
 
 * [`base_v5.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:  
@@ -13,7 +13,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
-[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="280"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
 
 ## Legs
 
