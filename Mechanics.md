@@ -59,3 +59,8 @@ The tibia servos are [MG90S mini servos](https://www.towerpro.com.tw/product/mg9
 * [`LED_holder.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/LED_holder.stl)    
   Fits a 3-mm LED into one of the holes of the base
 
+## Pictures of details
+
+Improved fixation of servo motor inside the body.
+
+[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg)
