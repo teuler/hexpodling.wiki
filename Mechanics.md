@@ -13,9 +13,9 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg" alt="Drawing" width="320"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg)
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6555.jpg" alt="Drawing" width="320"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6555.jpg)
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6557.jpg" alt="Drawing" width="320"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6557.jpg)
+[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg" alt="Drawing" width="240"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg)
+[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6555.jpg" alt="Drawing" width="240"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6555.jpg)
+[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6557.jpg" alt="Drawing" width="240"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6557.jpg)
 
 Improved fixation of servo motor inside the body.
 
