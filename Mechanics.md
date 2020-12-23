@@ -13,6 +13,9 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for hexbot electronics boards (new)
 
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg" alt="Drawing" width="420"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg)
+Improved fixation of servo motor inside the body.
+
 ## Legs
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
@@ -59,8 +62,3 @@ The tibia servos are [MG90S mini servos](https://www.towerpro.com.tw/product/mg9
 * [`LED_holder.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/LED_holder.stl)    
   Fits a 3-mm LED into one of the holes of the base
 
-## Pictures of details
-
-Improved fixation of servo motor inside the body.
-
-[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6556.jpg)
