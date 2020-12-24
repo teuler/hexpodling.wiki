@@ -15,13 +15,13 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 
 The following pictures illustrate the changes: Improved fixation of servo motor inside the body (_left_), axis with ball-bearing and additional shaft for cable of third servo per leg (_centre_), and servo axis with o-rings at the bottom of the body (_right_).
 
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg)
+[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg)
 
 ## Legs
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 
-[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
+[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/3dof_leg_2.png) 
 
 ### Coxa (hip)
 
@@ -58,9 +58,7 @@ The tibia servos are [MG90S mini servos](https://www.towerpro.com.tw/product/mg9
 
 The next picture shows a finished 3DOF leg (without the foot part.)
 
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6966.jpg)
-
-
+[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6966.jpg)
 
 ## Other parts
 
