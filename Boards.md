@@ -29,8 +29,6 @@ Connector | Description | TinyPICO
 **Cli** | Connector to robotling client board to receive commands via serial connection (UART 1); alternative to **BT** | pins 4,14 (RX,TX)
 **BT** | Socket for [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1) to receive commands via serial connection (UART 1); alternative to **Cli** | pins 4,14 (RX,TX)
 
-[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6967.jpg" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6967.jpg)
-
 ## Board for "behaviour engine"
 
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png)
@@ -63,3 +61,9 @@ Connector | Description | FeatherS2
 **COM2** | Additional serial port (e.g. for [TeraRanger Evo Mini 1](https://www.terabee.com/shop/lidar-tof-range-finders/teraranger-evo-mini/)) | pins IO33,IO5 (TX2,RX2)
 **I2C1,2** | I2C ports, each with 3.3V and ground | pins SCL,SDA 
 **NP** | NeoPixel | pin A10
+
+## Pictures
+
+"Walk engine" board with TinyPICO microcontroller mounted on the robot.
+
+[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6967.jpg" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6967.jpg)
