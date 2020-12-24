@@ -10,8 +10,6 @@
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
 * Connectors for servo battery voltage, buzzer, 1-cell LiPo battery, and potentiometer (e.g. mode selection)
 
-### Current PCB
-
 ### Versions
 
 * 0.3 - Prototype  
@@ -33,6 +31,8 @@ Connector | Description | TinyPICO
 
 ## Board for "behaviour engine"
 
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png" alt="Drawing" width="320"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png)
+
 ### Features
 
 * Socket for [FeatherS2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
@@ -42,10 +42,6 @@ Connector | Description | TinyPICO
 * 4x digital I/O (`DIO`) with 5V power supply (**warning: I/O pins are not 5V-tolerant**)
 * Power via 1-cell LiPo battery or from 5V step-up voltage regulator (selectable)
 * 1x connector for NeoPixel, onboard LED
-
-### Current PCB
-
-![](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png) 
 
 ### Versions
 
