@@ -15,7 +15,8 @@
 ### Versions
 
 * 0.3 - Prototype  
-  * Issues: Load detection does not work by servo channel but only total current, because current sense amplifiers are connected the wrong way (polarity wrong)
+  * Issue(s): 
+    * Load detection does not work by servo channel but only total current, because current sense amplifiers are connected the wrong way (polarity wrong)
 
 ### Connectors, sockets und jumpers
 
