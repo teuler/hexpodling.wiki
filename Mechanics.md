@@ -15,7 +15,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 
 Left: Improved fixation of servo motor inside the body. Centre: Axis with ball-bearing and additional shaft for cable of third servo (per leg). Right: Servo axis with o-rings at the bottom of the body.
 
-[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="800"/>](https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg)
+[<img align="left" src="https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/figure_1.jpg)
 
 
 ## Legs
