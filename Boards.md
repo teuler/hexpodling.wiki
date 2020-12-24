@@ -1,5 +1,7 @@
 ## Board for "walk engine"
 
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png" alt="Drawing" width="320"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png)
+
 ### Features
 
 * Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/)
@@ -9,8 +11,6 @@
 * Connectors for servo battery voltage, buzzer, 1-cell LiPo battery, and potentiometer (e.g. mode selection)
 
 ### Current PCB
-
-[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png" alt="Drawing" width="240"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png)
 
 ### Versions
 
