@@ -56,6 +56,12 @@ The tibia servos are [MG90S mini servos](https://www.towerpro.com.tw/product/mg9
 * [`foot.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/foot.stl)  
   Note that the foot needs to be printed from flexibel filament (e.g. TPU)
 
+The next picture shows a finished 3DOF leg (without the foot part.)
+
+[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6966.jpg)
+
+
+
 ## Other parts
 
 * [`switch_adapter.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/switch_adapter.stl)   
