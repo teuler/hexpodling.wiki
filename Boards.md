@@ -31,7 +31,7 @@ Connector | Description | TinyPICO
 **J1** | Jumper; if set, pull-down `D26` as dataline to client (`D` in `Cli`); if not, `D25`, `D26` can be used as I2C bus. |
 **J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
 **Cli** | Connector to robotling client board to receive commands via serial connection (UART 1) | pins 4,14 (RX,TX)
-**I2C** | Stemma QT connector to I2C bus | pins 25,26
+**I2C** | Stemma QT connector to I2C bus, with ground and 3V | pins 25,26
 ## Board for "behaviour engine"
 
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_client_v0_4.png)
