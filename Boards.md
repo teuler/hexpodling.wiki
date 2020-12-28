@@ -49,7 +49,9 @@ Connector | Description | TinyPICO
 ### Versions
 
 * 0.3 - Prototype  
-* 0.4 - Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. Also added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
+* 0.4 - Updated version
+  * Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. 
+  * Added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
 
 ### Connectors, sockets und jumpers
 
