@@ -1,6 +1,6 @@
 ## Board for "walk engine"
 
-[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png)
+[<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png)
 
 ### Features
 
