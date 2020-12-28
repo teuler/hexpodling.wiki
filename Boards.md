@@ -13,8 +13,7 @@
 ### Versions
 
 * 0.3 - Prototype  
-  * Issue(s): 
-    * Load detection does not work by servo channel but only total current, because current sense amplifiers are connected the wrong way (polarity wrong)
+  * **Issue**: Load detection does not work by servo channel but only total current, because current sense amplifiers are connected the wrong way (polarity wrong).
 * 0.4 - Updated and fixed version
   * Load detection fixed
   * External Bluetooth socket removed  
