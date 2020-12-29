@@ -6,18 +6,22 @@
 
 * Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/)
 * 8-channel servo current sensing (for estimating the servo load)
-* Socket for serial [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1)
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
-* Connectors for servo battery voltage, buzzer, 1-cell LiPo battery, and potentiometer (e.g. mode selection)
+* Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module
+* Connector for measuring servo battery voltage 
+* Connectors for piezzo buzzer, 1-cell LiPo battery, potentiometer (e.g. mode selection), and I2C (Stemma QT)
+* Option to auto-powerup board when servo voltage is detected
 
 ### Versions
 
 * 0.3 - Prototype  
+  * Socket for serial [HC05 BlueTooth module](https://www.reichelt.de/arduino-4duino-wireless-modul-hc-05-6-pin-arduino-hc-05-6-p170172.html?PROVID=2788&gclid=EAIaIQobChMIzsLmkZKi6gIVh63tCh0BCQXaEAQYAiABEgKVlPD_BwE&&r=1)
   * **Issue**: Load detection does not work by servo channel but only total current, because current sense amplifiers are connected the wrong way (polarity wrong).
 * 0.4 - Updated and fixed version
   * Load detection fixed
-  * External Bluetooth socket removed  
+  * Socket for serial HC05 BlueTooth module removed (as the TinyPICO supports BLE)
   * Stemma QT I2C connector added
+  * Optional relay added to enable auto-powerup upon detection of servo voltage
 
 ### Connectors, sockets und jumpers
 
