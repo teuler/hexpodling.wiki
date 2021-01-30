@@ -1,13 +1,3 @@
-## Boards
-
-"Walk engine" (server) board with TinyPICO microcontroller mounted on the robot.
-
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v1.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v1.png)
-
-"Behaviour engine" (client) board with FeatherS2 microcontroller mounted on top of the server board.
-
-[<img src="https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board2_v1.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board2_v1.png)
-
 ## PCB for "walk engine"
 
 [<img align="right" src="https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexbotling/blob/master/pictures/hexpod_v0_3.png)
