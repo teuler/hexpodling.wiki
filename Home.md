@@ -8,8 +8,9 @@ The Hexbotling is driven by two "brains" communicating via a serial connection:
 
 ## Content
 
-1. [Boards](https://github.com/teuler/hexbotling/wiki/Boards)  
-2. [Mechanics](https://github.com/teuler/hexbotling/wiki/Mechanics)  
+1. [Boards](https://github.com/teuler/hexbotling/wiki/Boards) 
+2. [Electronics](https://github.com/teuler/hexbotling/wiki/Electronics) 
+3. [Mechanics](https://github.com/teuler/hexbotling/wiki/Mechanics)  
 
 ## Repository structure
 
