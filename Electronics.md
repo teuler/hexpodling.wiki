@@ -8,4 +8,4 @@
 
 [<img src="https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board2_v1.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board2_v1.png)
 
-Continue to [PCBs](https://github.com/teuler/hexbotling/wiki/PCBs)  
+Continue to [PCBs](https://github.com/teuler/hexbotling/wiki/PCBs) ... 
