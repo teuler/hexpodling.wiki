@@ -76,6 +76,6 @@ Connector | Description | FeatherS2
 
 ## Pictures
 
-"Walk engine" board with TinyPICO microcontroller mounted on the robot.
+"Walk engine" board (server board) with TinyPICO microcontroller mounted on the robot.
 
-[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6967.jpg" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/IMG_6967.jpg)
+[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v1.png" alt="Drawing" width="960"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v1.png)
