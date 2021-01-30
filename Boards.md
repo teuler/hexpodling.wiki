@@ -82,4 +82,4 @@ Connector | Description | FeatherS2
 
 "Behaviour engine" (client) board with FeatherS2 microcontroller mounted on top of the server board.
 
-[<img align="center" src="https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v2.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v2.png)
+[<img align="centre" src="https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board2_v1.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board2_v1.png)
