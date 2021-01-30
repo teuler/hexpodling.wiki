@@ -67,3 +67,4 @@ The next picture shows a finished 3DOF leg (without the foot part.)
 * [`LED_holder.stl`](https://github.com/teuler/hexbotling/blob/master/printed_parts/LED_holder.stl)    
   Fits a 3-mm LED into one of the holes of the base
 
+Continue to [Electronics](https://github.com/teuler/hexbotling/wiki/Electronics) ...
