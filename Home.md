@@ -2,7 +2,7 @@
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_1177.jpg" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_1177.jpg)
 The "Hexpodling" is a work-in-progress, 3-degrees of freedom (3DOF) hexapod robot based on the [Vorpal](https://vorpalrobotics.com/wiki/index.php/Vorpal_The_Hexapod) from Vorpal Robotics. The original Vorpal is remote-controlled and 2DOF; it is aimed at teaching in schools. 
 
-The "Hexpodling" is driven by two "brains" communicating via a serial connection: 
+This robot is driven by two "brains" communicating via a serial connection: 
 * A [Raspberry Pi Pico microcontroller](https://www.raspberrypi.com/products/raspberry-pi-pico/) implements the "walk engine", which controls the servos, sequences leg movements and gaits (inverse kinematics), and manages the power. The "walk engine" acts as a server and accepts simple commands via an onboard serial port. It runs MMBasic using the [PicoMite firmware](https://geoffg.net/picomite.html) by Peter Mather and Geoff Graham.
 * A second Pico microcontroller acts as a client and will implement autonomous behaviour. It has connectors for various sensors. It also runs MMBasic.
 
