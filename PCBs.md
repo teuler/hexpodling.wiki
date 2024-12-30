@@ -1,16 +1,19 @@
+- [PCB for "walk engine"]()
+- [PCB for "behaviour engine"]()
+
 ## PCB for "walk engine"
 
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/hexpod_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/hexpod_v0_3.png)
 
 ### Features
 
-* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/) - now this socket is used as interface to the second PCB, which is stacked on top.
+* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/) - __now this socket is used as interface to the second PCB, which is stacked on top.__
 * 8-channel servo current sensing (for estimating the servo load)
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
 * Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module
 * Connector for measuring servo battery voltage 
-* Connectors for piezzo buzzer, 1-cell LiPo battery, potentiometer (e.g. mode selection), and I2C (Stemma QT)
-* Option to auto-powerup board when servo voltage is detected
+* Connectors for piezo buzzer, 1-cell LiPo battery, potentiometer (e.g. mode selection), and I2C (Stemma QT)
+* Option to auto-power-up board when servo voltage is detected
 
 ### Versions
 
@@ -19,17 +22,17 @@
   * **Issue**: Load detection does not work by servo channel but only total current, because current sense amplifiers are connected the wrong way (polarity wrong).
 * 0.4 - Updated and fixed version
   * Load detection fixed
-  * Socket for serial HC05 BlueTooth module removed (as the TinyPICO supports BLE)
+  * Socket for serial HC05 Bluetooth module removed (as the TinyPICO supports BLE)
   * Stemma QT I2C connector added
   * Optional relay added to enable auto-powerup upon detection of servo voltage
 
 ### Connectors, sockets, jumpers, and LEDs
 
-The LED 1 (yellow) is controlled by the EPS32 and hence activated program activity-dependent. LED 2 (red) is directly connected to the error pin of the Maestro Mini servo controller and indicates servo issues. LED 3 (green) is on whenever the board is powered by the battery.
+The LED 1 (yellow) is controlled by the "walk engine" and, hence, activated in a program activity-dependent manner. LED 2 (red) is directly connected to the error pin of the Maestro Mini servo controller and indicates servo issues. LED 3 (green) is on whenever the board is powered by the battery.
 
-Connector | Description | TinyPICO
+Connector | Description | Pico (on top PCB)
 --- | --- | ---
-**bat** | Connector to measure servo battery voltage. In addition, this input is used to auto-powerup board via a relay (see also J3)  | pin 33 (ADC1/5)
+**bat** | Connector to measure servo battery voltage. In addition, this input is used to auto-power-up board via a relay (see also J3)  | pin 33 (ADC1/5)
 **SC** | Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354) via serial port (UART 2) | pins 22,21 (RX,TX)
 **buzz** | Connector for passive piezzo buzzer | pin 15
 **pot** | Connector for potentiometer | pin 32 (ADC1/4)
