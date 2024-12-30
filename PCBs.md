@@ -41,7 +41,7 @@ Connector | Description | TinyPICO
 
 ## PCB for "behaviour engine"
 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/hexpod_client_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/hexpod_client_v0_4.png)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/hexpodling_client_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/hexpodling_client_v0_4.png)
 
 ### Features
 
