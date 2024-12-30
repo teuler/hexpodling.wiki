@@ -1,4 +1,4 @@
-- [PCB for "walk engine"]()
+- [PCB for "walk engine"](https://github.com/teuler/hexpodling/wiki/PCBs#pcb-for-walk-engine)
 - [PCB for "behaviour engine"]()
 
 ## PCB for "walk engine"
