@@ -20,7 +20,7 @@ The "Hexpodling" is driven by two "brains" communicating via a serial connection
 ├───pcbs                           PCB as Fritzing or KiCad files, BOM
 ├───code        
 |    ├───micropython               MicroPython code (DEPRECIATED)
-|    |    ├───hexpodling           hexpodling code for both boards   
+|    |    ├───hexpodling           Code for both boards   
 |    |    └───modules              Additional Python modules    
 |    └───mmbasic                   MMBasic code for both boards                   
 ├───pictures                       Pictures for WiKi
