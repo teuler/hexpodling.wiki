@@ -1,5 +1,5 @@
 - [PCB for "walk engine"](https://github.com/teuler/hexpodling/wiki/PCBs#pcb-for-walk-engine)
-- [PCB for "behaviour engine"]()
+- [PCB for "behaviour engine"](https://github.com/teuler/hexpodling/wiki/PCBs#pcb-for-behaviour-engine)
 
 ## PCB for "walk engine"
 
@@ -44,7 +44,7 @@ Connector | Description | Pico (on top PCB)
 
 ## PCB for "behaviour engine"
 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/hexpodling_client_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/hexpodling_client_v0_4.png)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/pcb_hexpodling_client_v2.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/pcb_hexpodling_client_v2.png)
 
 ### Features
 
