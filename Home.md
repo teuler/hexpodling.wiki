@@ -6,7 +6,7 @@ The "Hexpodling" is driven by two "brains" communicating via a serial connection
 * A [Raspberry Pi Pico microcontroller](https://www.raspberrypi.com/products/raspberry-pi-pico/) implements the "walk engine", which controls the servos, sequences leg movements and gaits (inverse kinematics), and manages the power. The "walk engine" acts as a server and accepts simple commands via an onboard serial port. It runs MMBasic using the [PicoMite firmware](https://geoffg.net/picomite.html) by Peter Mather and Geoff Graham.
 * A second Pico microcontroller acts as a client and will implement autonomous behaviour. It has connectors for various sensors. It also runs MMBasic.
 
-_Note that there was an earlier version that used ESP32 microcontrollers ([TinyPICO](https://www.tinypico.com/)) and MicroPython. I switched to MMBasic because I liked the idea of a BASIC controlled robot, plus I was not happy with the performance of MicroPython for the leg control._
+> Note: _There was an earlier version that used ESP32 microcontrollers ([TinyPICO](https://www.tinypico.com/)) and MicroPython. I switched to MMBasic because I liked the idea of a BASIC controlled robot, plus I was not happy with the performance of MicroPython for the leg control._
 
 ## Content
 
