@@ -1,5 +1,5 @@
 ## Hexpodling
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_1177.jpg" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_1177.jpg)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/hexpodling2_1.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/hexpodling2_1.png)
 The "Hexpodling" is a work-in-progress, 3-degrees of freedom (3DOF) hexapod robot based on the [Vorpal](https://vorpalrobotics.com/wiki/index.php/Vorpal_The_Hexapod) from Vorpal Robotics. The original Vorpal is remote-controlled and 2DOF; it is aimed at teaching in schools. 
 
 This robot is driven by two "brains" communicating via a serial connection: 
