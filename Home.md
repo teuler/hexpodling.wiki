@@ -19,10 +19,10 @@ _Note that there was an earlier version that used ESP32 microcontrollers ([TinyP
 ```
 ├───pcbs                           PCB as Fritzing or KiCad files, BOM
 ├───code        
-|    ├───micropython               MicroPython code (depreciated)
+|    ├───micropython               MicroPython code (DEPRECIATED)
 |    |    ├───hexpodling           hexpodling code for both boards   
 |    |    └───modules              Additional Python modules    
-|    └───mmbasic                   MMBasic code                      
+|    └───mmbasic                   MMBasic code for both boards                   
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl
 ```
