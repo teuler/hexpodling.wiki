@@ -1,4 +1,4 @@
-- "Walk engine board (server)
+- ["Walk engine" board (server)](https://github.com/teuler/hexpodling/wiki/Electronics#walk-engine-board-server)
 - 
 
 ## "Walk engine board (server)
