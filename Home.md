@@ -17,10 +17,12 @@ _Note that there was an earlier version that used ESP32 microcontrollers ([TinyP
 ## Repository structure
 
 ```
-├───boards                         PCB as .fzz (Fritzing), BOM
-├───code                           (Micro)Python code
-|    ├───hexpodling                hexpodling code for both boards   
-|    └───modules                   Additional Python modules            
+├───pcbs                           PCB as Fritzing or KiCad files, BOM
+├───code        
+|    ├───micropython               MicroPython code (depreciated)
+|    |    ├───hexpodling           hexpodling code for both boards   
+|    |    └───modules              Additional Python modules    
+|    └───mmbasic                   MMBasic code                      
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl
 ```
