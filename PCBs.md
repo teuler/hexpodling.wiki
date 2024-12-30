@@ -4,7 +4,7 @@
 
 ### Features
 
-* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/)
+* Socket for [TinyPICO](https://www.tinypico.com/) ESP32 module running [MicroPython](https://micropython.org/) - now this socket is used as interface to the second PCB, which is stacked on top.
 * 8-channel servo current sensing (for estimating the servo load)
 * Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354)
 * Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module
