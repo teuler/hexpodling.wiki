@@ -1,6 +1,8 @@
-## Electronics boards mounted onto the robot
+- "Walk engine board (server)
+- 
 
-"Walk engine" (server) board with TinyPICO microcontroller mounted on the robot.
+## "Walk engine board (server)
+This PCB was designed to carry an TinyPico (ESP32) microcontroller as server and  Tiny
 
 [<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexpodling_board1_v1.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexpodling_board1_v1.png)
 
