@@ -9,6 +9,6 @@ This PCB was designed to carry a TinyPico (ESP32) microcontroller running MicroP
 ## "Behaviour engine" (client) 
 This PCB is mounted on the server PCB and contains two Pico PR2040 microcontrollers.
 
-[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexpodling_board2_v2.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexpodling_board2_v2.png)
+[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexapodling_board2_v2.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexapodling_board2_v2.png)
 
 Continue to [PCBs](https://github.com/teuler/hexpodling/wiki/PCBs) ... 
