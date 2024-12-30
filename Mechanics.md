@@ -11,7 +11,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`lid_v1.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/lid_v1.stl)    
   "Lid" for body with space for battery and mounts for electronics caddy (new)
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/electronics_caddy_v2.stl)  
-  Caddy for hexbot electronics boards (new)
+  Caddy for hexpodling electronics boards (new)
 
 The following pictures illustrate the changes: Improved fixation of servo motor inside the body (_left_), axis with ball-bearing and additional shaft for cable of third servo per leg (_centre_), and servo axis with o-rings at the bottom of the body (_right_).
 
