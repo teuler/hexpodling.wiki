@@ -1,7 +1,7 @@
 Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) parts, a few modifications were made. These modifications are described in the following. For `.STL` files of these parts, see [here](https://github.com/teuler/hexpodling/tree/master/printed_parts).
 
 ## Body
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="640"/>](https://github.com/teuler/hexpodling/blob/master/pictures/base.png)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexpodling/blob/master/pictures/base.png)
 
 * [`base_v5.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:  
@@ -15,13 +15,13 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 
 The following pictures illustrate the changes: Improved fixation of servo motor inside the body (_left_), axis with ball-bearing and additional shaft for cable of third servo per leg (_centre_), and servo axis with o-rings at the bottom of the body (_right_).
 
-[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="480"/>](https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg)
 
 ## Legs
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 
-[<img align="center" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png) 
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png) 
 
 ### Coxa (hip)
 
@@ -58,7 +58,7 @@ The tibia servos are [MG90S mini servos](https://www.towerpro.com.tw/product/mg9
 
 The next picture shows a finished 3DOF leg (without the foot part.)
 
-[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="480"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
 
 ## Other parts
 
