@@ -1,7 +1,7 @@
 - [PCB for "walk engine"](https://github.com/teuler/hexpodling/wiki/PCBs#pcb-for-walk-engine)
 - [PCB for "behaviour engine"](https://github.com/teuler/hexpodling/wiki/PCBs#pcb-for-behaviour-engine)
 
-## PCB for "walk engine"
+## PCB for "walk engine" (server)
 
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/hexpod_v0_4.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/hexpod_v0_3.png)
 
@@ -44,7 +44,9 @@ Connector | Description | Server Pico | Client Pico.
 **Cli** | Connector to robotling client board to receive commands via serial connection (UART 1) | GP0/TX, GP1/RX |
 **I2C** | Stemma QT connector to I2C bus, with ground and 3V | GP19/SCL, GP18/SDA |
 
-## PCB for "behaviour engine"
+## PCB for "behaviour engine" (client)
+
+Other than in the previous design, the "client" PCB carries both Pico microcontrollers and connects to the "server" PCB via the socket that was meant to take the TinyPICO.  
 
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/pcb_hexpodling_client_v2.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/pcb_hexpodling_client_v2.png)
 
