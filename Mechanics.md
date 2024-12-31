@@ -19,10 +19,9 @@ The pictures on the right illustrate the changes: Improved fixation of servo mot
 
 ## Legs
 
-All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
-
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2a.png" alt="Drawing" width="520"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2a.png) 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="520"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
+
+All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 
 ### Coxa (hip)
 
@@ -34,6 +33,8 @@ The coxa servos are those from the original Vorpal; these are Tower Pro [MG90S m
   * Hole to fix two hinges with an M3 screw.
   * Alternative with a smaller hole to fix horn of mini servos with M2.0 screws 
     (e.g. [SH-0255MG](https://www.savox-shop.com/de/savoex-sh-0255mg-servo.html))
+
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="520"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
 
 ### Femur (upper leg) 
 
