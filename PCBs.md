@@ -35,13 +35,13 @@ LED 2 (red) is directly connected to the error pin of the Maestro Mini servo con
 Connector | Description | Server Pico | Client Pico.
 --- | --- | --- | ---
 **bat** | Connector to measure servo battery voltage. In addition, this input is used to auto-power-up board via a relay (see also J3)  | GP28/ADC2 |
-**SC** | Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354) via serial port (UART 2) | GP4/RX, GP5/TX |
+**SC** | Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354) via serial port | GP4/RX, GP5/TX<br>COM2 |
 **buzz** | Connector for passive piezo buzzer | GP6 |
 **pot** | Connector for potentiometer | | GP28/ADC2
 **J1** | Jumper; needs to stay open to enable I2C connector | |
 **J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. | |
 **J3** | Jumper; set to shortcut relay. Then, only the power switch determines if the board is powered or not. | |
-**Cli** | Connector to robotling client board to receive commands via serial connection (UART 1) | GP0/TX, GP1/RX |
+**Cli** | Connector to robotling client board to receive commands via serial connection | GP0/TX, GP1/RX<br>COM1 |
 **I2C** | Stemma QT connector to I2C bus, with ground and 3V | GP19/SCL, GP18/SDA |
 
 ## PCB for "behaviour engine" (client)
