@@ -21,7 +21,7 @@ The pictures on the right illustrate the changes: Improved fixation of servo mot
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="480"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png) 
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png" alt="Drawing" width="520"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2.png) 
 
 ### Coxa (hip)
 
