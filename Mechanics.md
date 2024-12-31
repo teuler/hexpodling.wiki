@@ -2,6 +2,7 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 
 ## Body
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/base.png)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg)
 
 * [`base_v5.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:  
@@ -13,13 +14,12 @@ Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) par
 * [`electronic_caddy_v2.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/electronics_caddy_v2.stl)  
   Caddy for the robot's electronics boards (new)
 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg)
-
 The pictures on the right illustrate the changes: Improved fixation of servo motor inside the body (_left_), axis with ball-bearing and additional shaft for cable of third servo per leg (_centre_), and servo axis with o-rings at the bottom of the body (_right_).
 
 ## Legs
 
 [<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2a.png" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2a.png) 
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 
@@ -52,8 +52,6 @@ The tibia servos are [MG90S mini servos](https://www.towerpro.com.tw/product/mg9
   * Alternative version for clones of the [MG90S mini servo](https://www.towerpro.com.tw/product/mg90s-3/)
 
 ### Foot
-
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
 
 * [`foot.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/foot.stl)  
   Note that the foot needs to be printed from flexibel filament (e.g. TPU)
