@@ -50,13 +50,12 @@ Connector | Description | Server Pico | Client Pico.
 
 ### Features
 
-* Socket for [FeatherS2](https://feathers2.io/#home) ESP32-S2 module running [CircuitPython](https://circuitpython.org/)
-* 2x I²C connectors ([Stemma QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt) format)
-* 2x serial ports, one to connect to the "walk engine" board (`Cli`), and one extra (`COM2`) accessible via a [Stemma QT](https://learn.adafruit.com/introducing-adafruit-stemma-qt) connector or as pins
-* 8-channel analog-in (`Ain`), 5V-tolerant, with 5V power supply
-* 4x digital I/O (`DIO`) with 5V power supply (**warning: I/O pins are not 5V-tolerant**)
-* Power via 1-cell LiPo battery or from 5V step-up voltage regulator (selectable)
-* 1x connector for NeoPixel, onboard LED
+* Sockets for two [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) microcontrollers
+* Connector for (round) TFT display (J5)
+* Extension connector (J3) for additional sensors etc.
+* 2x NeoPixels for indicating status of server and client
+* Protection of battery when Picos are powered via USB
+* Server and client are connected via serial interface plus two handshake lines
 
 ### Versions
 
@@ -64,18 +63,12 @@ Connector | Description | Server Pico | Client Pico.
 * 0.4 - Updated version
   * Small changes to adapt to [FeatherS2](https://feathers2.io/#home) pinout. 
   * Added the option to power the FeatherS2 from the LiPo connected to the "walk engine" board (including protection diode).
+* 2.0 - New design for two Pico microcontrollers
 
-### Connectors, sockets und jumpers
+### Circuit diagrams
 
-Connector | Description | FeatherS2
---- | --- | ---
-**J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
-**J3** | 3.3V power from the Feather's standard 3V3 pin or from the FeatherS2's extra 3V3 pin. |
-**J4** | If jumper set, then Feather is supplied with 5V from regulator via the `VUSB` pin (**FeatherS2 only**). In this case, no battery must be connected to `LiPo` |
-**DIO** | 4x digital I/O (**not 5V-tolerant**), each with ground and 5V pins | pins IO17,IO17, IO7,(IO6)
-**Ain** | 8x analog-in (5V-tolerant), each with ground and 5V pins | pins SCK,MOSI, MISO,IO3
-**Cli** | Serial connection to host board | pins TX,RX
-**COM2** | Additional serial port (e.g. for [TeraRanger Evo Mini 1](https://www.terabee.com/shop/lidar-tof-range-finders/teraranger-evo-mini/)) | pins IO33,IO5 (TX2,RX2)
-**I2C1,2** | I2C ports, each with 3.3V and ground | pins SCL,SDA 
-**NP** | NeoPixel | pin A10
+Server Pico:
+[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2" alt="Drawing" width="960"/>](https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2)
+
+
 
