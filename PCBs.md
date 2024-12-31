@@ -38,7 +38,7 @@ Connector | Description | Connected to ...
 **SC** | Connector for [18-channel Maestro Mini servo controller](https://www.pololu.com/product/1354) via serial port (UART 2) | GP4/RX, GP5/TX 
 **buzz** | Connector for passive piezo buzzer | GP6
 **pot** | Connector for potentiometer | GP28/ADC2<br>(__client Pico__)
-**J1** | Jumper; if set, pull-down `D26` as dataline to client (`D` in `Cli`); if not, `D25`, `D26` can be used as I2C bus. |
+**J1** | Jumper; needs to stay open to enable I2C connector |
 **J2** | Socket for [5V step-up voltage regulator](https://www.pololu.com/product/2562) module, which supports all 5V devices of the board. Note that enable pin is not supported. |
 **J3** | Jumper; set to shortcut relay. Then, only the power switch determines if the board is powered or not. 
 **Cli** | Connector to robotling client board to receive commands via serial connection (UART 1) | GP0/TX, GP1/RX
