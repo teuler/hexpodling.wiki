@@ -1,9 +1,7 @@
 Compared to the original [Vorpal](https://vorpalrobotics.com/wiki/index.php) parts, a few modifications were made. These modifications are described in the following. For `.STL` files of these parts, see [here](https://github.com/teuler/hexpodling/tree/master/printed_parts).
 
 ## Body
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/base_new_parts_highlighted.png" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/base.png)  
-
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/figure_1.jpg)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/body.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/body.png)  
 
 * [`base_v5.stl`](https://github.com/teuler/hexpodling/blob/master/printed_parts/base_v5.stl)  
   Body of the robot. Changes from the original:  
@@ -19,8 +17,7 @@ The pictures on the right illustrate the changes: Improved fixation of servo mot
 
 ## Legs
 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2a.png" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/3dof_leg_2a.png) 
-[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg" alt="Drawing" width="360"/>](https://github.com/teuler/hexpodling/blob/master/pictures/IMG_6966.jpg)
+[<img align="right" src="https://github.com/teuler/hexpodling/blob/master/pictures/leg.png" alt="Drawing" width="400"/>](https://github.com/teuler/hexpodling/blob/master/pictures/leg.png) 
 
 All leg parts were modified compared to the original Vorpal - mainly to allow for a 3rd degree of freedom, but also to be able to use real ball-bearings at the joints (for details, see below).
 
