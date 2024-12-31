@@ -67,8 +67,8 @@ Connector | Description | Server Pico | Client Pico.
 
 ### Circuit diagrams
 
-Server Pico:
-[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2" alt="Drawing" width="960"/>](https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2)
+Circuit diagram for new (v2.0) client PCB (also as [PDF](https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2.pdf)):
+[<img src="https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2.png" alt="Drawing" width="960"/>](https://github.com/teuler/hexpodling/blob/master/pictures/circuit_hexbotling_client_v2.png)
 
 
 
