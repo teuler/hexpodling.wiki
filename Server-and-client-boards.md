@@ -1,5 +1,5 @@
-- ["Walk engine" board (server)](https://github.com/teuler/hexpodling/wiki/Electronics#walk-engine-board-server)
-- ["Behaviour engine" board (client)](https://github.com/teuler/hexpodling/wiki/Electronics#behaviour-engine-board-client) 
+- ["Walk engine" board (server)](https://github.com/teuler/hexpodling/wiki/Server-and-client-boards#walk-engine-board-server)
+- ["Behaviour engine" board (client)](https://github.com/teuler/hexpodling/wiki/Server-and-client-boards#behaviour-engine-board-client) 
 
 ## "Walk engine" board (server)
 This PCB was designed to carry a TinyPICO (ESP32) microcontroller running MicroPython (as server). In this older picture, the TinyPICO is still attached. Now the second PCB, which is stacked on top, contains both microprocessors (server and client).
