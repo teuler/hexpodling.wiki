@@ -1,5 +1,5 @@
 - ...   
-- ["xxx](https://github.com/teuler/hexpodling/wiki/Electronics#walk-engine-board-server)
+- [VL53L5CX time-of-flight (ToF) sensor](https://github.com/teuler/hexpodling/wiki/Camera-and-ToF-sensor#vl53l5cx-time-of-flight-tof-sensor)
 
 ## VL53L5CX time-of-flight (ToF) sensor
 ### Power
