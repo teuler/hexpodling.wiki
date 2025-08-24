@@ -18,3 +18,5 @@ Power is received from the ESP32Cam board, by soldering a cable to `U1` (see bel
 
 [<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1.jpg)
 
+Continue to [PCBs](https://github.com/teuler/hexpodling/wiki/PCBs) ... 
+
