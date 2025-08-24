@@ -6,7 +6,7 @@ In addition, the ESP32 on the camera board controls a [VL53L5CX](https://www.spa
 - [VL53L5CX time-of-flight (ToF) sensor](https://github.com/teuler/hexpodling/wiki/Camera-and-ToF-sensor#vl53l5cx-time-of-flight-tof-sensor)
 
 ## ESP32 camera
-The camera is powered from the "logics" battery of the robot. To save energy, it can be powered on/off by the client board. To this end, a MAX603 regulator is used; it can be switched on/off via its `off` pin. After powering on, the ESP32 needs to be reset to exit flash-mode, which is done by a separate line connected to the `gnd\reset` pin (see figure below). To account for voltage peaks, a 100µF capacitor is added.
+The camera is powered from the "logics" battery of the robot. To save energy, it can be powered on/off by the client board. To this end, a MAX603 regulator is used; it can be switched on/off via its `off` pin. After powering on, the ESP32 needs to be reset to exit flash-mode, which is done by a separate line connected to the `gnd\reset` pin (see figure below). To account for voltage peaks, a 100 µF capacitor was added.
 
 [<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1A.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1A.jpg)
 
