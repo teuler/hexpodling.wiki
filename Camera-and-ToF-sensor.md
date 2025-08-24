@@ -6,13 +6,15 @@ In addition, the ESP32 on the camera board controls a [VL53L5CX](https://www.spa
 - [VL53L5CX time-of-flight (ToF) sensor](https://github.com/teuler/hexpodling/wiki/Camera-and-ToF-sensor#vl53l5cx-time-of-flight-tof-sensor)
 
 ## ESP32 camera
-The camera is powered from the "logics" battery of the robot. To save energy, it can be powered on/off by the client board. To this end, a MAX603 regulator is used; it can be switched on/off via its `Off` pin. After powering on, the ESP32 needs to be reset to exit flash-mode, which is done by a separate line connected to the `Gnd\Reset` pin (see figure below).
+The camera is powered from the "logics" battery of the robot. To save energy, it can be powered on/off by the client board. To this end, a MAX603 regulator is used; it can be switched on/off via its `off` pin. After powering on, the ESP32 needs to be reset to exit flash-mode, which is done by a separate line connected to the `gnd\reset` pin (see figure below).
 
 [<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1A.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1A.jpg)
 
 ## VL53L5CX time-of-flight (ToF) sensor
+The VL53L5CX module is connected via a [Qwiic](https://www.sparkfun.com/qwiic) cable (`sda`, `scl`, `vcc`, `gnd`) and uses the I2C protocol.
+
 ### Power
-Power is received from the ESP32Cam board, by soldering a cable to U1 (see below). This has the advantage that the ToF sensor is only powered on, when the ESP32 has already booted.
+Power is received from the ESP32Cam board, by soldering a cable to `U1` (see below). This has the advantage that the ToF sensor is only powered on, when the ESP32 has already booted.
 
 [<img src="https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/hexpodling/blob/master/pictures/Hexapod_board3_ESP32Cam_v1.jpg)
 
